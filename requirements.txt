@@ -1,0 +1,15 @@
+Counter==1.0.0
+PyYAML==6.0.3
+cuda-pathfinder==1.5.4
+cuda-toolkit==13.0.2
+huggingface_hub==1.16.1
+ipython_pygments_lexers==1.1.1
+jupyter_client==8.8.0
+jupyter_core==5.9.1
+mdurl==0.1.2
+pip-chill==1.0.5
+pure_eval==0.2.3
+sentence-transformers==5.5.1
+stack-data==0.6.3
+
+streamlit
